@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+config.json
+diagnostico_hid.txt
+MonitorBateria.exe
+MonitorBateria_Enviar.rar
